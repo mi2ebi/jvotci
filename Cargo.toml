@@ -25,5 +25,5 @@ rust-version.workspace = true
 
 [dependencies]
 # fancy-regex = "0.18.0"
-itertools = "0.15.0"
+itertools = "0.16.0"
 thiserror = "2.0.19"
